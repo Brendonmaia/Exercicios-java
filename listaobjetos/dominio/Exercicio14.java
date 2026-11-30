@@ -1,0 +1,11 @@
+package flamingo.aprendendo.basico.listaobjetos.dominio;
+
+public class Exercicio14 {
+    public String nome;
+    public int idade;
+
+    public void imprime() {
+        System.out.println(this.nome);
+        System.out.println(this.idade);
+    }
+}
